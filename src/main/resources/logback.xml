@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <springProperty scope="context" name="activeProfile" source="spring.profiles.active" defaultValue="default"/>
+    <property name="LOG_PATH" value="./logs"/>
+
+    <appender name="ROLLING" class="ch.qos.logback.core.rolling.RollingFileAppender" >
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+        <file>${LOG_PATH}/${activeProfile}-application.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/archived/application-%d{yyyy-MM-dd}.zip</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+    </appender>
+
+    <root level="info">
+        <appender-ref ref="ROLLING" />
+    </root>
+    
+    <!-- Additional specific logger if needed -->
+    <logger name="com.web.logger" level="info">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ROLLING" />
+    </logger>
+    
+    <!-- Profile-specific configurations -->
+    <springProfile name="dev">
+        <root level="debug">
+            <appender-ref ref="CONSOLE" />
+            <appender-ref ref="ROLLING" />
+        </root>
+    </springProfile>
+
+    <springProfile name="prod">
+        <root level="warn">
+            <appender-ref ref="CONSOLE" />
+            <appender-ref ref="ROLLING" />
+        </root>
+    </springProfile>
+
+    <springProfile name="sit">
+        <root level="info">
+            <appender-ref ref="CONSOLE" />
+            <appender-ref ref="ROLLING" />
+        </root>
+    </springProfile>
+
+    <springProfile name="uat">
+        <root level="info">
+            <appender-ref ref="CONSOLE" />
+            <appender-ref ref="ROLLING" />
+        </root>
+    </springProfile>
+
+
+
+</configuration>

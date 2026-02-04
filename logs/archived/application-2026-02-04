@@ -1,0 +1,676 @@
+2026-02-04 15:17:25 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - Starting LoggerGenerateApplication using Java 17.0.12 with PID 35072 (D:\Projects\Mnnish Projects\logger-generate\target\classes started by 123 in D:\Projects\Mnnish Projects\logger-generate)
+2026-02-04 15:17:25 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - Starting LoggerGenerateApplication using Java 17.0.12 with PID 35072 (D:\Projects\Mnnish Projects\logger-generate\target\classes started by 123 in D:\Projects\Mnnish Projects\logger-generate)
+2026-02-04 15:17:25 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - The following 1 profile is active: "dev"
+2026-02-04 15:17:25 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - The following 1 profile is active: "dev"
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.core.ContainerBase - Add container child [StandardHost[localhost]] to container [StandardEngine[Tomcat]]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.core.ContainerBase - Add container child [TomcatEmbeddedContext[]] to container [StandardEngine[Tomcat].StandardHost[localhost]]
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardServer[-1]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@b24929] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@b24929] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardService[Tomcat]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.mapper.MapperListener@590f3b95] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.mapper.MapperListener@590f3b95] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardService[Tomcat]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardServer[-1]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardServer[-1]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardServer[-1]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@b24929] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@b24929] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@b24929] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardService[Tomcat]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardService[Tomcat]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [SimpleRealm[StandardEngine[Tomcat]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [SimpleRealm[StandardEngine[Tomcat]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [SimpleRealm[StandardEngine[Tomcat]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [SimpleRealm[StandardEngine[Tomcat]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [SimpleRealm[StandardEngine[Tomcat]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.StandardRoot@45f63536] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.StandardRoot@45f63536] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.StandardRoot@45f63536] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.DirResourceSet@734d65ad] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.DirResourceSet@734d65ad] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.DirResourceSet@734d65ad] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.DirResourceSet@734d65ad] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.DirResourceSet@734d65ad] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.StandardRoot@45f63536] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.webresources.StandardRoot@45f63536] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [WebappLoader[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [WebappLoader[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [WebappLoader[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.a.catalina.loader.WebappLoader - Starting this Loader
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.webresources.Cache - Increased cache size by [531] for item [org.apache.catalina.webresources.CachedResource@3b69d362] at [/WEB-INF/classes] making total cache size [531]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [WebappLoader[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [WebappLoader[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [NonLoginAuthenticator[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [NonLoginAuthenticator[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [NonLoginAuthenticator[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [NonLoginAuthenticator[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [NonLoginAuthenticator[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardContextValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardContextValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardContextValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardContextValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardContextValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@4e3a88a4] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@4e3a88a4] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@4e3a88a4] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@4e3a88a4] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.deploy.NamingResourcesImpl@4e3a88a4] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 133 ms
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.core.ContainerBase - Add container child [StandardWrapper[dispatcherServlet]] to container [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardWrapperValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardWrapperValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardWrapperValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardWrapperValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardWrapperValve[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[].StandardWrapper[dispatcherServlet]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardManager[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardManager[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardManager[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.springframework.boot.tomcat.LazySessionIdGenerator@22023495] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.springframework.boot.tomcat.LazySessionIdGenerator@22023495] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.springframework.boot.tomcat.LazySessionIdGenerator@22023495] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.springframework.boot.tomcat.LazySessionIdGenerator@22023495] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.springframework.boot.tomcat.LazySessionIdGenerator@22023495] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.a.catalina.session.StandardManager - Persisted data file [C:\Users\123\AppData\Local\Temp\6C47DB99D2D211FB01B66860326E63ED968CED89\servlet-sessions\SESSIONS.ser] was not found
+java.io.FileNotFoundException: C:\Users\123\AppData\Local\Temp\6C47DB99D2D211FB01B66860326E63ED968CED89\servlet-sessions\SESSIONS.ser (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:111)
+	at org.apache.catalina.session.StandardManager.load(StandardManager.java:123)
+	at org.apache.catalina.session.StandardManager.startInternal(StandardManager.java:255)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4443)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1162)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1158)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:714)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:780)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1162)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1158)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:714)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:201)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:864)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:435)
+	at org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:131)
+	at org.springframework.boot.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:110)
+	at org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:408)
+	at org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:166)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:190)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:164)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:614)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at com.web.logger.LoggerGenerateApplication.main(LoggerGenerateApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52)
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardManager[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardManager[StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost].TomcatEmbeddedContext[]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [ErrorReportValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [ErrorReportValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [ErrorReportValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [ErrorReportValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [ErrorReportValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardHostValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardHostValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardHostValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardHostValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardHostValve[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat].StandardHost[localhost]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat].StandardHost[localhost]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngineValve[StandardEngine[Tomcat]]] to [INITIALIZING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngineValve[StandardEngine[Tomcat]]] to [INITIALIZED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngineValve[StandardEngine[Tomcat]]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngineValve[StandardEngine[Tomcat]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngineValve[StandardEngine[Tomcat]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat]]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardPipeline[StandardEngine[Tomcat]]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardEngine[Tomcat]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.mapper.MapperListener@590f3b95] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.mapper.MapperListener@590f3b95] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] DEBUG org.apache.catalina.mapper.Mapper - Registered host [localhost]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.a.catalina.mapper.MapperListener - Register Wrapper [dispatcherServlet] in Context [] for service [StandardService[Tomcat]]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.a.catalina.mapper.MapperListener - Register Context [] for service [StandardService[Tomcat]]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.a.catalina.mapper.MapperListener - Register host [localhost] at domain [null] for service [StandardService[Tomcat]]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [org.apache.catalina.mapper.MapperListener@590f3b95] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardService[Tomcat]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [StandardServer[-1]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.util.UtilityElf - Class org.postgresql.Driver found in Thread context class loader org.springframework.boot.devtools.restart.classloader.RestartClassLoader@16251e9a
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@16251e9a
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Projects/Mnnish%20Projects/logger-generate/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.web.logger.entity.Task]
+	Mapping files names []
+	Properties []
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-4 - configuration:
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@2a7b796
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProvider.............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProviderClassName....none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - driverClassName................."org.postgresql.Driver"
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................10
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-4"
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - username........................"postgres"
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2026-02-04 15:17:26 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (12506171-6619-4141-96d8-1f4ce445b0d4)
+2026-02-04 15:17:26 [restartedMain] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [restartedMain] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [restartedMain] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [restartedMain] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [restartedMain] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [restartedMain] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [restartedMain] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [restartedMain] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [restartedMain] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (12506171-6619-4141-96d8-1f4ce445b0d4)
+2026-02-04 15:17:26 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@630d4cbd
+2026-02-04 15:17:26 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 16.10
+	major: 16
+	minor: 10
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.9
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-02-04 15:17:26 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 16.10
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-02-04 15:17:26 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/logger_db]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.10
+	Default catalog/schema: logger_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.factory - HHH90020001: Instantiating factory [2effdad1-474c-47b5-9d5a-16ee62410192] with settings: {java.specification.version=17, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@535a4562, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Projects\Mnnish Projects\logger-generate\target\classes;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-web\4.0.2\spring-boot-starter-web-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.0.2\spring-boot-starter-jackson-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-jackson\4.0.2\spring-boot-jackson-4.0.2.jar;C:\Users\123\.m2\repository\tools\jackson\core\jackson-databind\3.0.4\jackson-databind-3.0.4.jar;C:\Users\123\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.20\jackson-annotations-2.20.jar;C:\Users\123\.m2\repository\tools\jackson\core\jackson-core\3.0.4\jackson-core-3.0.4.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.0.2\spring-boot-starter-tomcat-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.0.2\spring-boot-starter-tomcat-runtime-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.2\spring-boot-web-server-4.0.2.jar;C:\Users\123\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.15\tomcat-embed-core-11.0.15.jar;C:\Users\123\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.15\tomcat-embed-el-11.0.15.jar;C:\Users\123\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.15\tomcat-embed-websocket-11.0.15.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.0.2\spring-boot-tomcat-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.0.2\spring-boot-http-converter-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-web\7.0.3\spring-web-7.0.3.jar;C:\Users\123\.m2\repository\org\springframework\spring-beans\7.0.3\spring-beans-7.0.3.jar;C:\Users\123\.m2\repository\io\micrometer\micrometer-observation\1.16.2\micrometer-observation-1.16.2.jar;C:\Users\123\.m2\repository\io\micrometer\micrometer-commons\1.16.2\micrometer-commons-1.16.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.0.2\spring-boot-webmvc-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-servlet\4.0.2\spring-boot-servlet-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-webmvc\7.0.3\spring-webmvc-7.0.3.jar;C:\Users\123\.m2\repository\org\springframework\spring-aop\7.0.3\spring-aop-7.0.3.jar;C:\Users\123\.m2\repository\org\springframework\spring-expression\7.0.3\spring-expression-7.0.3.jar;C:\Users\123\.m2\repository\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-devtools\4.0.2\spring-boot-devtools-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot\4.0.2\spring-boot-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-context\7.0.3\spring-context-7.0.3.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.0.2\spring-boot-autoconfigure-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter\4.0.2\spring-boot-starter-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.0.2\spring-boot-starter-logging-4.0.2.jar;C:\Users\123\.m2\repository\ch\qos\logback\logback-classic\1.5.25\logback-classic-1.5.25.jar;C:\Users\123\.m2\repository\ch\qos\logback\logback-core\1.5.25\logback-core-1.5.25.jar;C:\Users\123\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.3\log4j-to-slf4j-2.25.3.jar;C:\Users\123\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.3\log4j-api-2.25.3.jar;C:\Users\123\.m2\repository\org\slf4j\jul-to-slf4j\2.0.17\jul-to-slf4j-2.0.17.jar;C:\Users\123\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\123\.m2\repository\org\yaml\snakeyaml\2.5\snakeyaml-2.5.jar;C:\Users\123\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\123\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.4\jakarta.xml.bind-api-4.0.4.jar;C:\Users\123\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\123\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\123\.m2\repository\org\springframework\spring-core\7.0.3\spring-core-7.0.3.jar;C:\Users\123\.m2\repository\commons-logging\commons-logging\1.3.5\commons-logging-1.3.5.jar;C:\Users\123\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\123\.m2\repository\org\postgresql\postgresql\42.7.9\postgresql-42.7.9.jar;C:\Users\123\.m2\repository\org\checkerframework\checker-qual\3.52.0\checker-qual-3.52.0.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.0.2\spring-boot-starter-data-jpa-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.0.2\spring-boot-starter-jdbc-4.0.2.jar;C:\Users\123\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.0.2\spring-boot-data-jpa-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.0.2\spring-boot-data-commons-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-persistence\4.0.2\spring-boot-persistence-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\data\spring-data-commons\4.0.2\spring-data-commons-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.0.2\spring-boot-hibernate-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-jpa\4.0.2\spring-boot-jpa-4.0.2.jar;C:\Users\123\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\123\.m2\repository\org\hibernate\orm\hibernate-core\7.2.1.Final\hibernate-core-7.2.1.Final.jar;C:\Users\123\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\123\.m2\repository\org\jboss\logging\jboss-logging\3.6.1.Final\jboss-logging-3.6.1.Final.jar;C:\Users\123\.m2\repository\org\hibernate\models\hibernate-models\1.0.1\hibernate-models-1.0.1.jar;C:\Users\123\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\123\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.6\jaxb-runtime-4.0.6.jar;C:\Users\123\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.6\jaxb-core-4.0.6.jar;C:\Users\123\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\123\.m2\repository\org\glassfish\jaxb\txw2\4.0.6\txw2-4.0.6.jar;C:\Users\123\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\123\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\123\.m2\repository\org\springframework\spring-orm\7.0.3\spring-orm-7.0.3.jar;C:\Users\123\.m2\repository\org\springframework\data\spring-data-jpa\4.0.2\spring-data-jpa-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-tx\7.0.3\spring-tx-7.0.3.jar;C:\Users\123\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-aspects\7.0.3\spring-aspects-7.0.3.jar;C:\Users\123\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.0.2\spring-boot-jdbc-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-sql\4.0.2\spring-boot-sql-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\boot\spring-boot-transaction\4.0.2\spring-boot-transaction-4.0.2.jar;C:\Users\123\.m2\repository\org\springframework\spring-jdbc\7.0.3\spring-jdbc-7.0.3.jar, com.sun.management.jmxremote.authenticate=false, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, java.vendor.url=https://java.oracle.com/, catalina.useNaming=false, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, java.vm.specification.version=17, os.name=Windows 11, APPLICATION_NAME=logger-generate, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-4), sun.java.launcher=SUN_STANDARD, user.country=IN, sun.boot.library.path=C:\Program Files\Java\jdk-17\bin, com.sun.management.jmxremote.ssl=false, sun.java.command=com.web.logger.LoggerGenerateApplication, spring.application.admin.enabled=true, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-4), hibernate.transaction.jta.platform=org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform@28503829, com.sun.management.jmxremote=, jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, spring.boot.project.name=logger-generate, user.home=C:\Users\123, user.language=en, java.specification.vendor=Oracle Corporation, java.version.date=2024-07-16, java.home=C:\Program Files\Java\jdk-17, file.separator=\, spring.output.ansi.enabled=always, java.vm.compressedOopsMode=32-bit, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=17.0.12+8-LTS-286, user.name=123, spring.jmx.enabled=true, stdout.encoding=UTF-8, path.separator=;, management.endpoints.jmx.exposure.include=*, os.version=10.0, java.runtime.name=Java(TM) SE Runtime Environment, file.encoding=UTF-8, java.vm.name=Java HotSpot(TM) 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/dev-application.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\123\AppData\Local\Temp\, catalina.home=C:\Users\123\AppData\Local\Temp\tomcat.8080.1299603354806220022, com.sun.management.jmxremote.port=65335, java.version=17.0.12, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Projects\Mnnish Projects\logger-generate, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=35072, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\123\AppData\Local\Temp\tomcat.8080.1299603354806220022, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@229a2ae0, native.encoding=Cp1252, java.library.path=C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;D:/Software/sts-4.30.0.RELEASE//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin/server;D:/Software/sts-4.30.0.RELEASE//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Git\cmd;C:\Program Files\apache-maven-3.9.11\bin;C:\Users\123\AppData\Local\Microsoft\WindowsApps;C:\Users\123\AppData\Local\Programs\Microsoft VS Code\bin;;D:\Software\sts-4.30.0.RELEASE;;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, emulated-client, sharing, java.vm.version=17.0.12+8-LTS-286, java.rmi.server.randomIDs=true, java.rmi.server.hostname=localhost, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-4), java.class.version=61.0, LOGGED_APPLICATION_NAME=[logger-generate] }
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.HQL_FUNCTIONS - Available HQL Functions:
+	abs(NUMERIC arg)
+	Double acos(NUMERIC arg)
+	Double acosh(NUMERIC arg)
+	Boolean any(BOOLEAN predicate)
+	array( ... )
+	array_agg(arg)
+	array_append( ... )
+	array_concat( ... )
+	Boolean array_contains(ARRAY haystackArray, OBJECT needleElementOrArray)
+	Boolean array_contains_nullable(ARRAY haystackArray, OBJECT needleElementOrArray)
+	array_fill(OBJECT element, INTEGER elementCount)
+	array_fill_list(OBJECT element, INTEGER elementCount)
+	array_get(ARRAY array, INTEGER index)
+	Boolean array_includes(ARRAY haystackArray, OBJECT needleArray)
+	Boolean array_includes_nullable(ARRAY haystackArray, OBJECT needleArray)
+	Boolean array_intersects(ARRAY array0, OBJECT array1)
+	Boolean array_intersects_nullable(ARRAY array0, OBJECT array1)
+	Integer array_length(ARRAY array)
+	array_list( ... )
+	Boolean array_overlaps(ARRAY array0, OBJECT array1)
+	Boolean array_overlaps_nullable(ARRAY array0, OBJECT array1)
+	Integer array_position(ARRAY array, OBJECT element[, INTEGER startPosition])
+	int[] array_positions(ARRAY array, OBJECT element)
+	List array_positions_list(ARRAY array, OBJECT element)
+	array_prepend( ... )
+	array_remove( ... )
+	array_remove_index( ... )
+	array_replace(ARRAY array, OBJECT old, OBJECT new)
+	array_set( ... )
+	array_slice(ARRAY array, INTEGER start, INTEGER end)
+	String array_to_string( ... )
+	array_trim(ARRAY array, INTEGER elementsToRemove)
+	Integer ascii(STRING arg)
+	Double asin(NUMERIC arg)
+	Double asinh(NUMERIC arg)
+	Double atan(NUMERIC arg)
+	Double atan2(NUMERIC arg0, NUMERIC arg1)
+	Double atanh(NUMERIC arg)
+	avg(arg)
+	bit_and(arg)
+	Integer bit_length(STRING_OR_CLOB arg)
+	bit_or(arg)
+	bitand(arg0, arg1)
+	bitnot(arg)
+	bitor(arg0, arg1)
+	bitxor(arg0, arg1)
+	Boolean bool_and(BOOLEAN predicate)
+	Boolean bool_or(BOOLEAN predicate)
+	cast(arg as Type)
+	Double cbrt(NUMERIC arg)
+	ceiling(NUMERIC arg)
+	Character char(INTEGER arg)
+	Integer character_length(STRING_OR_CLOB arg)
+	Character chr(INTEGER arg)
+	coalesce(arg0[, arg1[, ...]])
+	String collate(STRING string as COLLATION collation)
+	(STRING string0[, STRING string1[, ...]])
+	Double corr(NUMERIC arg0, NUMERIC arg1)
+	Double cos(NUMERIC arg)
+	Double cosh(NUMERIC arg)
+	Double cot(NUMERIC arg)
+	Long count([distinct ]{arg|*})
+	Double covar_pop(NUMERIC arg0, NUMERIC arg1)
+	Double covar_samp(NUMERIC arg0, NUMERIC arg1)
+	Double cume_dist([arg0[, ...]])
+	Date current date
+	Time current time
+	Timestamp current timestamp
+	Date current_date
+	Instant current_instant
+	Time current_time
+	Timestamp current_timestamp
+	date_trunc(STRING field, TEMPORAL datetime)
+	dateadd(TEMPORAL_UNIT field, INTEGER magnitude, TEMPORAL datetime)
+	Long|Double datediff(TEMPORAL_UNIT field, TEMPORAL start, TEMPORAL end)
+	Double degrees(NUMERIC arg)
+	Long dense_rank([arg0[, ...]])
+	Boolean every(BOOLEAN predicate)
+	Double exp(NUMERIC arg)
+	extract(TEMPORAL_UNIT field from TEMPORAL arg)
+	first_valueANY value
+	floor(NUMERIC arg)
+	String format(TEMPORAL datetime as STRING pattern)
+	greatest(COMPARABLE arg0, COMPARABLE arg1[, arg2[, ...]])
+	String hex(arg)
+	ifnull(arg0, arg1)
+	String initcap(arg)
+	String insert(STRING string, INTEGER start, INTEGER length, STRING replacement)
+	Instant instant
+	String json_array([arg0[, ...]])
+	String json_array_append(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_array_insert(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_arrayagg(arg0[, arg1])
+	Boolean json_exists(IMPLICIT_JSON arg0, STRING arg1)
+	String json_insert(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_mergepatch(IMPLICIT_JSON arg0, IMPLICIT_JSON arg1[, arg2[, ...]])
+	String json_object( ... )
+	String json_objectagg(arg0, arg1[, arg2, arg3])
+	String json_query( ... )
+	String json_remove(IMPLICIT_JSON arg0, STRING arg1)
+	String json_replace(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_set(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	json_value( ... )
+	lagANY value[, INTEGER offset[, ANY default]]
+	last_valueANY value
+	leadANY value[, INTEGER offset[, ANY default]]
+	least(COMPARABLE arg0, COMPARABLE arg1[, arg2[, ...]])
+	String left(STRING string, INTEGER length)
+	length
+	String listagg(STRING arg0, STRING arg1)
+	Double ln(NUMERIC arg)
+	LocalDate local date
+	LocalDateTime local datetime
+	LocalTime local time
+	LocalDate local_date
+	LocalDateTime local_datetime
+	LocalTime local_time
+	Time localtime
+	Timestamp localtimestamp
+	Integer locate(STRING pattern, STRING string[, INTEGER start])
+	Double log(NUMERIC arg0[, NUMERIC arg1])
+	Double log10(NUMERIC arg)
+	String lower(STRING string)
+	String lpad(STRING string, INTEGER length[, STRING padding])
+	String ltrim(STRING string[, STRING characters])
+	Date make_date(INTEGER arg0, INTEGER arg1, INTEGER arg2)
+	Time make_time(INTEGER arg0, INTEGER arg1, INTEGER arg2)
+	Timestamp make_timestamp(INTEGER arg0, INTEGER arg1, INTEGER arg2, INTEGER arg3, INTEGER arg4, INTEGER arg5)
+	Timestamp make_timestamptz(INTEGER arg0, INTEGER arg1, INTEGER arg2, INTEGER arg3, INTEGER arg4, INTEGER arg5[, INTEGER arg6])
+	max(COMPARABLE arg)
+	byte[] md5(arg)
+	Double median(NUMERIC arg)
+	min(COMPARABLE arg)
+	Integer mod(INTEGER arg0, INTEGER arg1)
+	mode()
+	nth_valueANY value, INTEGER nth
+	nullif(arg0, arg1)
+	Integer octet_length(STRING_OR_CLOB arg)
+	OffsetDateTime offset datetime
+	OffsetDateTime offset_datetime
+	Integer ordinal(ENUM arg)
+	String overlay(string placing replacement from start[ for length])
+	String pad(STRING string with INTEGER length {leading|trailing}[ STRING character])
+	Double percent_rank([arg0[, ...]])
+	percentile_cont(NUMERIC arg)
+	percentile_disc(NUMERIC arg)
+	Double pi
+	Integer position(STRING pattern in STRING string)
+	Double power(NUMERIC arg0, NUMERIC arg1)
+	Double radians(NUMERIC arg)
+	Long rank([arg0[, ...]])
+	(STRING string, STRING pattern[, STRING flags])
+	Double regr_avgx(NUMERIC arg0, NUMERIC arg1)
+	Double regr_avgy(NUMERIC arg0, NUMERIC arg1)
+	Double regr_count(NUMERIC arg0, NUMERIC arg1)
+	Double regr_intercept(NUMERIC arg0, NUMERIC arg1)
+	Double regr_r2(NUMERIC arg0, NUMERIC arg1)
+	Double regr_slope(NUMERIC arg0, NUMERIC arg1)
+	Double regr_sxx(NUMERIC arg0, NUMERIC arg1)
+	Double regr_sxy(NUMERIC arg0, NUMERIC arg1)
+	Double regr_syy(NUMERIC arg0, NUMERIC arg1)
+	String repeat(STRING string, INTEGER times)
+	String replace(STRING string, STRING pattern, STRING replacement)
+	String reverse(STRING arg)
+	String right(STRING string, INTEGER length)
+	round(NUMERIC number[, INTEGER places])
+	Long row_number()
+	String rpad(STRING string, INTEGER length[, STRING padding])
+	String rtrim(STRING string[, STRING characters])
+	byte[] sha(arg)
+	Integer sign(NUMERIC arg)
+	Double sin(NUMERIC arg)
+	Double sinh(NUMERIC arg)
+	String soundex(arg)
+	sql
+	Double sqrt(NUMERIC arg)
+	Double stddev(NUMERIC arg)
+	Double stddev_pop(NUMERIC arg)
+	Double stddev_samp(NUMERIC arg)
+	String str(arg)
+	String string(ENUM arg)
+	String substr(STRING string, INTEGER start[, INTEGER length])
+	String substring(STRING string{ from|,} INTEGER start[{ for|,} INTEGER length])
+	sum(arg)
+	Double tan(NUMERIC arg)
+	Double tanh(NUMERIC arg)
+	timestampadd(TEMPORAL_UNIT field, INTEGER magnitude, TEMPORAL datetime)
+	Long|Double timestampdiff(TEMPORAL_UNIT field, TEMPORAL start, TEMPORAL end)
+	String to_char(ANY arg0[, STRING arg1, STRING arg2])
+	Date to_date(STRING arg0[, STRING arg1, STRING arg2])
+	Double to_number(STRING arg0[, STRING arg1, STRING arg2])
+	Timestamp to_timestamp(STRING arg0[, STRING arg1, STRING arg2])
+	String translate(STRING arg0, STRING arg1, STRING arg2)
+	String trim([[{leading|trailing|both} ][STRING arg0 ]from] STRING arg1)
+	trunc( ... )
+	truncate( ... )
+	String upper(STRING string)
+	Double var_pop(NUMERIC arg)
+	Double var_samp(NUMERIC arg)
+	Double variance(NUMERIC arg)
+	String xmlagg( ... )
+	String xmlcomment(STRING arg)
+	String xmlconcat( ... )
+	String xmlelement( ... )
+	Boolean xmlexists( ... )
+	String xmlforest( ... )
+	String xmlpi( ... )
+	String xmlquery( ... )
+
+2026-02-04 15:17:26 [restartedMain] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.mapping.Table - No alter strings for table: tasks
+2026-02-04 15:17:26 [restartedMain] DEBUG org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [2effdad1-474c-47b5-9d5a-16ee62410192] (default)
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-04 15:17:26 [restartedMain] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.webresources.Cache - Increased cache size by [521] for item [org.apache.catalina.webresources.CachedResource@463fc97e] at [/index.html] making total cache size [1052]
+2026-02-04 15:17:26 [restartedMain] DEBUG _.s.w.s.HandlerMapping.Mappings - 
+	c.w.l.c.TaskController:
+	{PUT [/api/tasks/{id}]}: updateTask(Long,Task)
+	{POST [/api/tasks]}: createTask(Task)
+	{GET [/api/tasks]}: getAllTasks()
+	{DELETE [/api/tasks/{id}]}: deleteTask(Long)
+2026-02-04 15:17:26 [restartedMain] DEBUG _.s.w.s.HandlerMapping.Mappings - 
+	o.s.b.w.a.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-02-04 15:17:26 [HikariPool-4:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Pool stats (total=1/10, idle=1/10, active=0, waiting=0)
+2026-02-04 15:17:26 [restartedMain] DEBUG _.s.w.s.HandlerMapping.Mappings - 'beanNameHandlerMapping' {}
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (e3085463-05b0-4b5a-8fef-1fc2be599641)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.webresources.Cache - Increased cache size by [501] for item [org.apache.catalina.webresources.CachedResource@31b80d46] at [/] making total cache size [1553]
+2026-02-04 15:17:26 [restartedMain] DEBUG _.s.w.s.HandlerMapping.Mappings - 'resourceHandlerMapping' {/webjars/**=ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]], /**=ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]}
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STARTING_PREP]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STARTING]
+2026-02-04 15:17:26 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-04 15:17:26 [restartedMain] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STARTED]
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-04 15:17:26 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - Started LoggerGenerateApplication in 0.385 seconds (process running for 123.848)
+2026-02-04 15:17:26 [restartedMain] INFO  c.w.logger.LoggerGenerateApplication - Started LoggerGenerateApplication in 0.385 seconds (process running for 123.848)
+2026-02-04 15:17:26 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (e3085463-05b0-4b5a-8fef-1fc2be599641)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@7e5756f4
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=2/10, idle=2/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (2d79f365-8873-4846-adb3-b63a18712301)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (2d79f365-8873-4846-adb3-b63a18712301)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@7090a74e
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=3/10, idle=3/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (518110cb-f25d-45fd-a7eb-d8a03a183fa0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (518110cb-f25d-45fd-a7eb-d8a03a183fa0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@74af3d84
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=4/10, idle=4/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (96d5ecc4-9875-4af6-a682-678ad1a2b0f9)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (96d5ecc4-9875-4af6-a682-678ad1a2b0f9)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@31adad75
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=5/10, idle=5/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (c92182db-41b6-4008-b64a-b5b8997a7fb9)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (c92182db-41b6-4008-b64a-b5b8997a7fb9)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@7589ad42
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=6/10, idle=6/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (2a9362b8-a2c8-42ab-8768-fbfd4cffd57d)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (2a9362b8-a2c8-42ab-8768-fbfd4cffd57d)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@56de6a
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=7/10, idle=7/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (4279408e-8ed9-43d4-bdb9-b90494dbcf36)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (4279408e-8ed9-43d4-bdb9-b90494dbcf36)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@d9880f9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=8/10, idle=8/10, active=0, waiting=0)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (d9009e38-93d8-4d28-91ff-bdb4947c7790)
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:26 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (d9009e38-93d8-4d28-91ff-bdb4947c7790)
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@5182523a
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=9/10, idle=9/10, active=0, waiting=0)
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Attempting to create/setup new connection (990f2975-aa11-47b7-893b-36f551edc75e)
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG org.postgresql.Driver - Connecting with URL: jdbc:postgresql://localhost:5432/logger_db
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection - PostgreSQL JDBC Driver 42.7.9
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setDefaultFetchSize = 0
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setQueryTimeout = 0
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG org.postgresql.jdbc.PgConnection -   setPrepareThreshold = 5
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Trying to establish a protocol version 3 connection to localhost:5432
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Receive Buffer Size is 65,536
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG o.p.core.v3.ConnectionFactoryImpl - Send Buffer Size is 65,536
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Established new connection (990f2975-aa11-47b7-893b-36f551edc75e)
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@695906f5
+2026-02-04 15:17:27 [HikariPool-4:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After adding stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-02-04 15:17:37 [RMI TCP Connection(4)-127.0.0.1] DEBUG sun.rmi.transport.tcp - RMI TCP Connection(4)-127.0.0.1: (port 65341) connection closed
+2026-02-04 15:17:37 [RMI TCP Connection(4)-127.0.0.1] DEBUG sun.rmi.transport.tcp - RMI TCP Connection(4)-127.0.0.1: close connection, socket: Socket[addr=/127.0.0.1,port=64942,localport=65341]
+2026-02-04 15:17:37 [RMI TCP Connection(4)-127.0.0.1] DEBUG sun.rmi.transport.tcp - RMI TCP Connection(4)-127.0.0.1: socket close: Socket[addr=/127.0.0.1,port=64942,localport=65341]
+2026-02-04 15:17:42 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-02-04 15:17:42 [Thread-13] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-04 15:17:42 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-02-04 15:17:42 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-02-04 15:17:42 [Thread-13] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STOPPING_PREP]
+2026-02-04 15:17:42 [Thread-13] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STOPPING]
+2026-02-04 15:17:42 [Thread-13] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-02-04 15:17:42 [Thread-13] DEBUG o.apache.catalina.util.LifecycleBase - Setting state for [Connector["http-nio-8080"]] to [STOPPED]
+2026-02-04 15:17:42 [Thread-13] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-04 15:17:42 [Thread-13] DEBUG org.hibernate.orm.factory - HHH90020005: Closing factory [2effdad1-474c-47b5-9d5a-16ee62410192]
+2026-02-04 15:17:42 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2026-02-04 15:17:42 [Thread-13] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Before shutdown stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@630d4cbd: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@7e5756f4: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@7090a74e: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@74af3d84: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@31adad75: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@7589ad42: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@56de6a: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@d9880f9: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@5182523a: (connection evicted)
+2026-02-04 15:17:42 [HikariPool-4:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-4 - Closing connection org.postgresql.jdbc.PgConnection@695906f5: (connection evicted)
+2026-02-04 15:17:42 [Thread-13] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - After  shutdown stats (total=0/10, idle=0/10, active=0, waiting=0)
+2026-02-04 15:17:42 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
